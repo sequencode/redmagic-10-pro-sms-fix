@@ -1,0 +1,7 @@
+id=redmagic10pro_sms_fix
+name=RedMagic 10 Pro GSI SMS Fix
+version=v1.0
+versionCode=1
+author=SEQUENCODE
+description=Fixes incoming SMS arriving hours late, more than once, or not at all on the RedMagic 10 Pro (NX789J) running Android 16 GSIs. The vendor imsdaemon lets the modem register for SMS over IMS, but the QTI ImsService that should take and acknowledge those messages lives in system_ext and is missing on a GSI. Stopping imsdaemon keeps SMS on the circuit-switched path. Steps aside when an ImsService is installed. Aborts silently on other devices.
+updateJson=https://raw.githubusercontent.com/sequencode/redmagic-10-pro-sms-fix/master/update.json
